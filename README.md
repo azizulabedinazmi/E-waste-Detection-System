@@ -86,13 +86,6 @@ There are the following options you can change in the graphical interface:
 
 Custom License - Feel free to use this for research and educational purposes.
 
-## 👨‍💻 Developer
-
-**Azizul Abedin Azmi**
-- 🔗 GitHub: [azizulabedinazmi](https://github.com/azizulabedinazmi)
-- 🎓 ORCID: [0009-0003-5269-6900](https://orcid.org/0009-0003-5269-6900)
-- 🌐 Portfolio: Advanced Agricultural AI Systems
-
 ## 🙏 Acknowledgments
 
 - **timm Library**: State-of-the-art computer vision models
